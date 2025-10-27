@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyWeather Enhanced</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🌦 MyWeather Enhanced</h1>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search city or village..." id="cityInput" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="weather-card">
+      <img src="assets/default.png" class="weather-icon" alt="Weather" />
+      <h2 class="city">--</h2>
+      <h3 class="temp">--°C</h3>
+      <p class="desc">---</p>
+
+      <div class="details">
+        <div>
+          <p>💧 Humidity</p>
+          <h4 class="humidity">--%</h4>
+        </div>
+        <div>
+          <p>💨 Wind</p>
+          <h4 class="wind">-- km/h</h4>
+        </div>
+      </div>
+    </div>
+
+    <footer>Built by Sayantan 🌍</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
